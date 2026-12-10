@@ -22,7 +22,7 @@ declare function api:get-base-uri-public() as xs:string {
 };
 
 (:~
- : Returns a html or related file.
+ : Returns a html or related file. test
  : @param  $file  file or unknown path
  : @return rest response and binary file
  :)
